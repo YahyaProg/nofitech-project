@@ -7,7 +7,7 @@ const authConfig = {
 };
 export const baseUrl = process.env.APP_APIURL;
 export const apiClient = axios.create({
-  baseURL: baseUrl || "https://api.example.com",
+  baseURL: baseUrl || "https://jsonplaceholder.typicode.com",
   timeout: 10000,
 });
 export const getRefreshToken = () => {

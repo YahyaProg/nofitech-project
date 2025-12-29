@@ -22,10 +22,10 @@ const UserInfo = ({ id }: { id: string }) => {
         <Card className="w-full pt-0 max-w-lg mx-auto shadow-lg rounded-2xl overflow-hidden hover:shadow-2xl transition-shadow duration-300">
           <CardHeader className="bg-gradient-to-r from-gray-200 to-gray-100 p-6 flex flex-col sm:flex-row sm:justify-between items-center gap-4">
             <div className="text-center sm:text-start">
-              <CardTitle className="text-xl md:text-2xl font-bold">
+              <CardTitle className="text-xl md:text-2xl text-gray-900 font-bold">
                 {response?.name}
               </CardTitle>
-              <CardDescription className="text-sm md:text-base opacity-90">
+              <CardDescription className="text-sm md:text-base text-gray-500 opacity-90">
                 {response?.email}
               </CardDescription>
             </div>
